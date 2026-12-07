@@ -1,0 +1,6 @@
+Total bytes (including this file): 157921140
+Total MiB: 150.61
+Media bytes: 157874773
+Media MiB: 150.56
+Files: 64
+Media copies: 58
